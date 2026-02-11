@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 const Bedroom = () => {
     return (
-        <Section id="bedroom" className="bg-transparent">
+        <Section id="bedroom" className="bg-transparent" autoHeight={true}>
             <div className="grid md:grid-cols-2 gap-12 w-full max-w-6xl">
 
                 <div className="space-y-8">

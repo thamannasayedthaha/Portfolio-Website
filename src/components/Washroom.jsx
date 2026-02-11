@@ -13,7 +13,7 @@ const Washroom = () => {
     const [isMirrorClean, setIsMirrorClean] = useState(false);
 
     return (
-        <Section id="washroom" className="bg-transparent">
+        <Section id="washroom" className="bg-transparent" autoHeight={true}>
             <div className="flex flex-col md:flex-row items-center justify-center gap-16 w-full max-w-5xl">
 
                 {/* 1. Vanity / Mirror Area */}

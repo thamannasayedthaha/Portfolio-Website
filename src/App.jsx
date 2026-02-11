@@ -10,9 +10,11 @@ import ArtCorner from './components/ArtCorner';
 import Washroom from './components/Washroom';
 import Window from './components/Window';
 
+import BackToBlueprint from './components/BackToBlueprint';
+
 function App() {
     return (
-        <main className="w-full overflow-hidden">
+        <main className="w-full overflow-hidden flex flex-col gap-[60px]">
             <Facade />
             <FloorPlan />
             <AboutMe />
@@ -23,6 +25,7 @@ function App() {
             <ArtCorner />
             <Washroom />
             <Window />
+            <BackToBlueprint />
         </main>
     );
 }

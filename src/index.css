@@ -24,6 +24,13 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: 'Bad Script';
+    src: url('/fonts/BadScript-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 :root {
     --bg-color: #fcfcfc;
     --grid-color: #e5e5e5;

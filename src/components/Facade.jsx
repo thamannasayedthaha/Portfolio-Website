@@ -4,10 +4,12 @@ import Section from './Section';
 import SakuraRain from './SakuraRain';
 
 const ROTATING_TEXTS = [
-    "A Graphic Designer",
-    "A UI/UX Enthusiast",
-    "A Shutterbug",
-    "A Foodie"
+    "Graphic designer",
+    "UI/UX enthusiast",
+    "Illustrator",
+    "Artist",
+    "Foodie",
+    "Shutterbug"
 ];
 
 const Facade = () => {
@@ -30,7 +32,7 @@ const Facade = () => {
                     <AnimatePresence mode="wait">
                         <motion.p
                             key={index}
-                            className="text-lg md:text-xl font-medium text-gray-600 absolute top-0 left-0"
+                            className="text-base md:text-lg font-medium text-gray-600 absolute top-0 left-0"
                             style={{ fontFamily: '"Montserrat", sans-serif' }}
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -46,7 +48,7 @@ const Facade = () => {
             {/* --- TOP RIGHT: Name --- */}
             <div className="absolute top-6 right-6 md:top-12 md:right-12 z-20 text-right">
                 <h2
-                    className="text-lg md:text-xl font-bold text-gray-600"
+                    className="text-base md:text-lg font-bold text-gray-600"
                     style={{ fontFamily: '"Montserrat", sans-serif' }}
                 >
                     Thamanna Sayed Thaha
@@ -84,6 +86,10 @@ const Facade = () => {
                     {/* CTA: Inside animation group. */}
                     <div className="z-30 -mt-4 pointer-events-auto flex flex-col items-center translate-x-[12%]">
                         <motion.div
+                            onClick={() => {
+                                const element = document.getElementById('floor-plan');
+                                if (element) element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                            }}
                             className="bg-white border-2 border-[#5C79A9] rounded-full px-12 py-3 shadow-md flex flex-col items-center cursor-pointer"
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -94,7 +100,7 @@ const Facade = () => {
                                 className="text-[#5C79A9] text-base font-medium tracking-wide mb-0"
                                 style={{ fontFamily: '"Montserrat", sans-serif' }}
                             >
-                                Explore more
+                                Explore More
                             </p>
                         </motion.div>
 

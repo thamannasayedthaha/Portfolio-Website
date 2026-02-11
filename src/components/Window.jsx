@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 const Window = () => {
     return (
-        <Section id="window" className="bg-gradient-to-b from-blue-50 to-blue-200">
+        <Section id="window" className="bg-transparent" autoHeight={true}>
             <div className="w-full max-w-3xl text-center relative z-10">
                 {/* Window Illustration Frame - Schematic */}
                 <div className="w-[300px] h-[300px] mx-auto bg-sky-300 border-[16px] border-white shadow-2xl mb-8 relative overflow-hidden rounded-t-full">

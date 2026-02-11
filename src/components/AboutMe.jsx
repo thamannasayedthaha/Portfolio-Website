@@ -4,7 +4,7 @@ import Section from './Section';
 
 const AboutMe = () => {
     return (
-        <Section id="aboutme" className="bg-transparent pt-32">
+        <Section id="aboutme" className="bg-transparent" autoHeight={true}>
             <div className="flex flex-col md:flex-row items-center justify-between gap-12 w-full max-w-6xl">
 
                 {/* Visual Side: Welcome Mat / Illustration */}
@@ -14,47 +14,40 @@ const AboutMe = () => {
                     transition={{ duration: 0.8 }}
                     className="md:w-[45%] relative"
                 >
-                    <div className="relative z-10 bg-white p-4 rounded-2xl shadow-xl transform -rotate-3 border-2 border-[#5C79A9]/20">
+                    <div className="relative z-10">
                         <img
-                            src="/assets/flower_girl.png"
+                            src="/assets/thamannas_home.png"
                             alt="Thamanna Illustration"
-                            className="w-full h-auto rounded-xl grayscale-[50%] hover:grayscale-0 transition-all duration-500"
+                            className="w-full h-auto transition-all duration-500 scale-[1.2]"
                         />
-                        <div className="mt-4 text-center">
-                            <p className="text-[#5C79A9] font-bold text-lg" style={{ fontFamily: '"Picky Sway", system-ui' }}>Thamanna Sayed Thaha</p>
-                            <p className="text-gray-400 text-xs uppercase tracking-widest font-bold">Graphic Designer | Visual Storyteller</p>
-                        </div>
                     </div>
                     {/* Decorative Background Shape */}
                     <div className="absolute -top-10 -left-10 w-64 h-64 bg-[#D44F4F]/5 rounded-full blur-3xl -z-10" />
                 </motion.div>
 
-                {/* Text Side: Content */}
-                <div className="md:w-1/2 flex flex-col items-start text-left">
+                {/* Content Container */}
+                <div className="md:w-[45%] ml-auto pl-12">
                     <motion.div
-                        initial={{ opacity: 0, y: 30 }}
+                        initial={{ opacity: 0, y: 50 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.2 }}
                     >
-                        <h2 className="text-5xl font-bold text-[#5C79A9] mb-4" style={{ fontFamily: '"Picky Sway", system-ui' }}>Welcome to my Foyer</h2>
-                        <h3 className="text-2xl text-[#D44F4F] font-bold mb-6" style={{ fontFamily: '"Montserrat", sans-serif' }}>Who am I?</h3>
+                        <h2 className="text-7xl font-bold text-[#5C79A9] mb-8 leading-tight" style={{ fontFamily: '"Picky Sway", system-ui' }}>
+                            <span style={{ color: '#D44F4F', fontSize: '120%' }}>Welcome</span>
+                            <br />
+                            to my home
+                        </h2>
 
-                        <div className="space-y-6 text-gray-600 leading-relaxed font-medium">
+                        <div className="space-y-6 text-gray-600 text-base md:text-lg leading-relaxed font-medium" style={{ fontFamily: '"Montserrat", sans-serif' }}>
                             <p>
-                                I am a designer driven by the belief that every brand has a soul waiting to be seen.
-                                My journey began with a simple sketchbook and has evolved into a passion for
-                                crafting visual narratives that resonate.
+                                I’ve always believed that the best creative work feels like a lived-in home—intentional, layered, and a little bit personal.
                             </p>
                             <p>
-                                With a background in Graphic Design and a keen eye for detail, I specialize in
-                                branding, illustration, and digital design. I love blending modern minimalism
-                                with expressive artistic touches.
+                                You’re catching me at the entrance, where I hang up the technical side of my life to show you the heart of what I do. My days are spent at the intersection of pixels and paper, moving between the fluid lines of a digital sketch and the rigid grit of a video timeline. I’m a builder of visuals, a student of light, and a believer that even the most complex design should feel as welcoming as a front door.
                             </p>
-                            <div className="flex gap-4 pt-4">
-                                <span className="bg-[#5C79A9]/10 text-[#5C79A9] px-4 py-2 rounded-full text-sm font-bold">Curious</span>
-                                <span className="bg-[#5C79A9]/10 text-[#5C79A9] px-4 py-2 rounded-full text-sm font-bold">Passionate</span>
-                                <span className="bg-[#5C79A9]/10 text-[#5C79A9] px-4 py-2 rounded-full text-sm font-bold">Creative</span>
-                            </div>
+                            <p>
+                                Kick off your shoes. Stay a while.
+                            </p>
                         </div>
                     </motion.div>
                 </div>
